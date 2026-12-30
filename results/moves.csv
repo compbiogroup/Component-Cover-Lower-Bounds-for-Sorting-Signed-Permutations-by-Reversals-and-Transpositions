@@ -1,0 +1,9 @@
+n,states,pairs,cover_errors,transport_errors,violations_odd_oriented,violations_oriented,violations_even,violations_largest,split_drop_odd_oriented,split_drop_oriented,split_drop_even,split_drop_largest
+2,8,32,0,0,0,0,0,0,0,0,0,0
+3,48,480,0,0,0,0,0,0,0,0,0,0
+4,384,7680,0,0,0,0,0,0,1,0,0,0
+5,3840,134400,0,0,0,0,0,0,1,0,0,0
+6,46080,2580480,0,0,0,0,0,0,1,0,0,0
+7,645120,54190080,0,0,0,0,0,0,1,0,0,0
+8,10321920,1238630400,0,0,0,0,0,0,1,0,0,0
+9,185794560,30656102400,0,0,0,0,0,0,1,0,0,0
